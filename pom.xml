@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>com.klook.travel</groupId>
+  <artifactId>klook-booking-sdk</artifactId>
+  <version>1.8.0</version>
+  <packaging>jar</packaging>
+  <name>klook-booking-sdk</name>
+  <description>Klook Travel booking SDK (com.klook.travel)</description>
+  <properties>
+    <maven.compiler.source>11</maven.compiler.source>
+    <maven.compiler.target>11</maven.compiler.target>
+  </properties>
+</project>
